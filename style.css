@@ -1,0 +1,25 @@
+body{
+  font-family:sans-serif;
+  text-align:center;
+  background:#111;
+  color:white;
+}
+
+button{
+  margin:5px;
+  padding:10px 15px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+#card{
+  margin:25px;
+}
+
+img{
+  width:250px;
+  height:250px;
+  object-fit:cover;
+  border-radius:15px;
+}
