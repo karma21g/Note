@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Tier Swipe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="menu">
+  <h1>Choisis ton thème</h1>
+  <button onclick="start('anime')">Anime</button>
+  <button onclick="start('film')">Film</button>
+  <button onclick="start('game')">Jeu vidéo</button>
+  <button onclick="start('Partenaire')">Partenaire</button>
+</div>
+
+<div id="game" style="display:none">
+  <h3 id="username"></h3>
+  <button onclick="back()">← changer thème</button>
+
+  <div id="swipe-area">
+    <div id="card">
+      <img id="img" src="">
+      <h2 id="title">Chargement...</h2>
+    </div>
+  </div>
+
+  <div id="buttons">
+    <button onclick="skip()">Passer ⬅️</button>
+    <div id="score-buttons"></div>
+    <button onclick="alertFinal()">Terminer le tour 🏁</button>
+  </div>
+
+  <h3 id="stats"></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
